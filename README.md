@@ -1,6 +1,7 @@
 <p align="center">
   <img src="./hardening.jpg" alt="Docker Production Hardening" width="100%" />
 </p>
+
 # Docker Hardening Baseline
 
 A minimal, production-ready `docker-compose.yml` baseline applying core container security controls out of the box.
